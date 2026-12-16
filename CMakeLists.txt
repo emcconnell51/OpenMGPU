@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.20)
+project(OpenMGPU LANGUAGES CXX)
+if(NOT WIN32)
+  message(FATAL_ERROR "The initial DXGI probe requires Windows.")
+endif()
+add_executable(openmgpu-probe src/main.cpp)
+target_compile_features(openmgpu-probe PRIVATE cxx_std_17)
+target_link_libraries(openmgpu-probe PRIVATE dxgi d3d12)
