@@ -1,5 +1,30 @@
-OpenMGPU
-Open Multi-GPU Gaming Initiative
+![OpenMGPU](assets/logo.svg)
+
+# Open Multi-GPU Gaming Initiative
+
+**Status: early research | License: Apache-2.0 | Contributors welcome**
+
+OpenMGPU explores whether multiple consumer GPUs can cooperate on gaming workloads. Our goal is to establish what is feasible through reproducible experiments, not to promise universal compatibility or higher FPS.
+
+## Get involved
+
+- [Engineering assignments](https://github.com/emcconnell51/OpenMGPU/issues)
+- [Community discussions](https://github.com/emcconnell51/OpenMGPU/discussions)
+- [Contribution guidelines](CONTRIBUTING.md)
+- [Call for contributors](docs/RECRUITMENT.md)
+
+## First experimental prototype
+
+The initial Windows C++ DXGI probe enumerates graphics adapters and reports memory descriptors and basic D3D12 device support. Source is available in [src/main.cpp](src/main.cpp); see [build instructions](docs/BUILD.md). It has not yet been compiled or validated on Windows hardware. It does not accelerate games.
+
+## Project documentation
+
+- [Roadmap](ROADMAP.md)
+- [Architecture](ARCHITECTURE.md)
+- [Research notebook](RESEARCH.md)
+- [Apache 2.0 license](LICENSE)
+
+## Original project vision
 
 One PC. Multiple GPUs. More gaming performance.
 
